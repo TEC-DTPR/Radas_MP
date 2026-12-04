@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-04T08:43+00:00",
+  "generado": "2026-12-04T12:07+00:00",
   "keywords": [
     "GEÓGRAFO",
     "GIS",
@@ -40,65 +40,52 @@
       "org": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DEL ELQUI",
       "titulo": "ADQUISICIÓN DE ATLAS, PLANISFERIOS, MAPAS, GLOBOS  PARA ESCUELA DAGOBERTO CAMPOS NUÑEZ Y COLEGIO HEROES DE LA CONCEPCION",
       "monto": 1483135,
-      "dias": 3,
+      "dias": 2,
       "cierre": "2026-12-07",
       "keyword": "MAPAS",
       "ofertas_actuales": 0,
       "region": "Región de Coquimbo ",
       "momento": "am",
-      "probabilidad": 61
+      "probabilidad": 59
     },
     {
       "codigo": "1214102-1564-COT26",
       "org": "CORP MUNICIPAL DE DESARROLLO SOCIAL DE PUDAHUEL",
       "titulo": "(CCO) MARCOS ACRILICOS",
       "monto": 500000,
-      "dias": 3,
+      "dias": 2,
       "cierre": "2026-12-07",
       "keyword": "MARCOS",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
-      "probabilidad": 61
+      "probabilidad": 59
     },
     {
       "codigo": "4117-350-COT26",
       "org": "I MUNICIPALIDAD DE CURACAUTIN",
       "titulo": "Adquisición de galvanos, marcos para diplomas y otros para el Programa Mujeres Jefas de Hogar",
       "monto": 1083065,
-      "dias": 3,
+      "dias": 2,
       "cierre": "2026-12-07",
       "keyword": "MARCOS",
       "ofertas_actuales": 0,
       "region": "Región de la Araucanía ",
       "momento": "am",
-      "probabilidad": 61
-    },
-    {
-      "codigo": "1049-2020-COT26",
-      "org": "INSTITUTO DE FOMENTO PESQUERO",
-      "titulo": "Adquisición de un kit portátil de fotografía macro submarina, con cámara, carcasa, iluminación y accesorios necesarios para su funcionamiento",
-      "monto": 2000000,
-      "dias": 3,
-      "cierre": "2026-12-07",
-      "keyword": "FOTOGRAFÍA",
-      "ofertas_actuales": 0,
-      "region": "Región de los Lagos ",
-      "momento": "am",
-      "probabilidad": 61
+      "probabilidad": 59
     },
     {
       "codigo": "5517-602-COT26",
       "org": "UNIVERSIDAD DE CHILE",
       "titulo": "SOL.998  Compra de Materiales para el Área de Conservación y Restauración  MAPA",
       "monto": 712000,
-      "dias": 1,
+      "dias": 0,
       "cierre": "2026-12-05",
       "keyword": "MAPA",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
-      "probabilidad": 57
+      "probabilidad": 55
     },
     {
       "codigo": "1288512-66-COT26",
@@ -192,17 +179,17 @@
       "probabilidad": 55
     },
     {
-      "codigo": "4280-542-COT26",
-      "org": "I MUNICIPALIDAD DE CATEMU",
-      "titulo": "SE SOLICITA COTIZAR CAPACITACIÓN EN FOTOGRAFÍA DIGITAL PARA EMPRENDEDORAS DE LA COMUNA.",
-      "monto": 1000000,
-      "dias": 0,
-      "cierre": "2026-12-04",
-      "keyword": "FOTOGRAFÍA",
+      "codigo": "1698-215-COT26",
+      "org": "CORP ADMINISTRATIVA DEL PODER JUDICIAL",
+      "titulo": "ADQUISICION DE PANELES LED, MARCOS, FOCOS Y AMPOLLETAS",
+      "monto": 1,
+      "dias": 4,
+      "cierre": "2026-12-09",
+      "keyword": "MARCOS",
       "ofertas_actuales": 0,
-      "region": "Región de Valparaíso ",
+      "region": "Región de Coquimbo ",
       "momento": "am",
-      "probabilidad": 55
+      "probabilidad": 53
     },
     {
       "codigo": "4738-245-COT26",
@@ -227,19 +214,6 @@
       "keyword": "MARCOS",
       "ofertas_actuales": 1,
       "region": "Región de los Lagos ",
-      "momento": "am",
-      "probabilidad": 50
-    },
-    {
-      "codigo": "744835-786-COT26",
-      "org": "I MUNICIPALIDAD DE LO ESPEJO",
-      "titulo": "PACK DE TIMBRE - CUADROS PARA FOTOGRAFIA  - OTROS",
-      "monto": 7000000,
-      "dias": 0,
-      "cierre": "2026-12-04",
-      "keyword": "FOTOGRAFIA",
-      "ofertas_actuales": 1,
-      "region": "Región Metropolitana de Santiago",
       "momento": "am",
       "probabilidad": 50
     },
