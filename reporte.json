@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-03T22:54+00:00",
+  "generado": "2026-12-04T08:43+00:00",
   "keywords": [
     "GEÓGRAFO",
     "GIS",
@@ -242,19 +242,6 @@
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
       "probabilidad": 50
-    },
-    {
-      "codigo": "559322-340-COT26",
-      "org": "UNIVERSIDAD DE CHILE",
-      "titulo": "Horas de Vuelo Helicóptero - TA",
-      "monto": 7000000,
-      "dias": 0,
-      "cierre": "2026-12-03",
-      "keyword": "VUELO",
-      "ofertas_actuales": 2,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 45
     },
     {
       "codigo": "3853-732-COT26",
