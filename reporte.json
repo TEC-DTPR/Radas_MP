@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-08T22:56+00:00",
+  "generado": "2026-12-09T07:25+00:00",
   "keywords": [
     "GEÓGRAFO",
     "GIS",
@@ -131,13 +131,13 @@
       "org": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DEL ELQUI",
       "titulo": "ADQUISICIÓN DE ATLAS, PLANISFERIOS, MAPAS, GLOBOS  PARA ESCUELA DAGOBERTO CAMPOS NUÑEZ Y COLEGIO HEROES DE LA CONCEPCION",
       "monto": 1483135,
-      "dias": 2,
+      "dias": 1,
       "cierre": "2026-12-11",
       "keyword": "MAPAS",
       "ofertas_actuales": 1,
       "region": "Región de Coquimbo ",
       "momento": "am",
-      "probabilidad": 54
+      "probabilidad": 52
     },
     {
       "codigo": "2292-1185-COT26",
