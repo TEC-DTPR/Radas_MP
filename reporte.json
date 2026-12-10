@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-10T02:07+00:00",
+  "generado": "2026-12-10T12:07+00:00",
   "keywords": [
     "GEÓGRAFO",
     "GIS",
@@ -36,19 +36,6 @@
   "dias_atras": 7,
   "licitaciones": [
     {
-      "codigo": "3615-241-COT26",
-      "org": "ILUSTRE MINICIPALIDAD DE COMBARBALA",
-      "titulo": "MATERIALES ESCOLARES PARA JARDÍN INFANTIL Y SALA CUNA DE SAN MARCOS - COMBARBALÁ.",
-      "monto": 728280,
-      "dias": 1,
-      "cierre": "2026-12-11",
-      "keyword": "MARCOS",
-      "ofertas_actuales": 0,
-      "region": "Región de Coquimbo ",
-      "momento": "am",
-      "probabilidad": 57
-    },
-    {
       "codigo": "5067-3201-COT26",
       "org": "UNIVERSIDAD DE SANTIAGO DE CHILE",
       "titulo": "Sol.95390 CC111 / Aquisición de Equipo Drone y Tableta Gráfica",
@@ -56,19 +43,6 @@
       "dias": 0,
       "cierre": "2026-12-10",
       "keyword": "DRONE",
-      "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
-      "codigo": "883-227-COT26",
-      "org": "DIRECCION GENERAL DE AERONAUTICA CIVIL",
-      "titulo": "CAPACITACIÓN EN MATERIAL A-320, ARRIENDO SIMULADOR DE VUELO (FTD) PARA EL SUBDEPARTAMENTO TRANSPORTE PÚBLICO-DSO.",
-      "monto": 6300000,
-      "dias": 0,
-      "cierre": "2026-12-10",
-      "keyword": "VUELO",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
@@ -114,6 +88,19 @@
       "probabilidad": 55
     },
     {
+      "codigo": "3615-241-COT26",
+      "org": "ILUSTRE MINICIPALIDAD DE COMBARBALA",
+      "titulo": "MATERIALES ESCOLARES PARA JARDÍN INFANTIL Y SALA CUNA DE SAN MARCOS - COMBARBALÁ.",
+      "monto": 728280,
+      "dias": 0,
+      "cierre": "2026-12-11",
+      "keyword": "MARCOS",
+      "ofertas_actuales": 0,
+      "region": "Región de Coquimbo ",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
       "codigo": "1426394-16-COT26",
       "org": "Servicio Local de Educación Pública Iquique",
       "titulo": "GPR ADQ. DE MARCOS A4 PARA DIPLOMAS - ESCUELA EDUARDO LLANOS",
@@ -140,28 +127,41 @@
       "probabilidad": 55
     },
     {
+      "codigo": "883-227-COT26",
+      "org": "DIRECCION GENERAL DE AERONAUTICA CIVIL",
+      "titulo": "CAPACITACIÓN EN MATERIAL A-320, ARRIENDO SIMULADOR DE VUELO (FTD) PARA EL SUBDEPARTAMENTO TRANSPORTE PÚBLICO-DSO.",
+      "monto": 6300000,
+      "dias": 0,
+      "cierre": "2026-12-11",
+      "keyword": "VUELO",
+      "ofertas_actuales": 1,
+      "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 50
+    },
+    {
       "codigo": "1461054-449-COT26",
       "org": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DEL ELQUI",
       "titulo": "ADQUISICIÓN DE ATLAS, PLANISFERIOS, MAPAS, GLOBOS  PARA ESCUELA DAGOBERTO CAMPOS NUÑEZ Y COLEGIO HEROES DE LA CONCEPCION",
       "monto": 1483135,
-      "dias": 1,
+      "dias": 0,
       "cierre": "2026-12-11",
       "keyword": "MAPAS",
       "ofertas_actuales": 1,
       "region": "Región de Coquimbo ",
       "momento": "am",
-      "probabilidad": 52
+      "probabilidad": 50
     },
     {
-      "codigo": "4738-245-COT26",
-      "org": "I MUNICIPALIDAD DE CODEGUA",
-      "titulo": "Compra de diseño impresión e instalación del mapa de activos comunitarios de la comuna Programa MAIS FC",
-      "monto": 309400,
+      "codigo": "4329-320-COT26",
+      "org": "I MUNICIPALIDAD DE NIQUEN",
+      "titulo": "CONFECCION DE MAPAS DE ACTIVOS COMUNITARIOS DE ALIMENTACIÓN SALUDABLE Y ACTIVIDAD FÍSICA – DESAMU ÑIQUÉN SOL 4155",
+      "monto": 200000,
       "dias": 0,
-      "cierre": "2026-12-10",
-      "keyword": "MAPA",
-      "ofertas_actuales": 2,
-      "region": "Región del Libertador General Bernardo O´Higgins",
+      "cierre": "2026-12-11",
+      "keyword": "MAPAS",
+      "ofertas_actuales": 0,
+      "region": "Región del Ñuble",
       "momento": "am",
       "probabilidad": 45
     },
