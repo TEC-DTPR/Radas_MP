@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-11T05:06+00:00",
+  "generado": "2026-12-11T12:54+00:00",
   "keywords": [
     "GEÓGRAFO",
     "GIS",
@@ -40,13 +40,13 @@
       "org": "I MUNICIPALIDAD DE LAGO RANCO",
       "titulo": "Elaboración y tramitación del Informe de Mitigación de Impacto Vial (IMIV) Proyecto \"CONSTRUCCIÓN FERIA COSTUMBRISTA, COMUNA DE LAGO RANCO\"",
       "monto": 2500000,
-      "dias": 4,
+      "dias": 3,
       "cierre": "2026-12-15",
       "keyword": "IMIV",
       "ofertas_actuales": 0,
       "region": "Región de Los Ríos",
       "momento": "am",
-      "probabilidad": 63
+      "probabilidad": 61
     },
     {
       "codigo": "2311-119-COT26",
@@ -112,32 +112,6 @@
       "region": "Región de Coquimbo ",
       "momento": "am",
       "probabilidad": 55
-    },
-    {
-      "codigo": "883-227-COT26",
-      "org": "DIRECCION GENERAL DE AERONAUTICA CIVIL",
-      "titulo": "CAPACITACIÓN EN MATERIAL A-320, ARRIENDO SIMULADOR DE VUELO (FTD) PARA EL SUBDEPARTAMENTO TRANSPORTE PÚBLICO-DSO.",
-      "monto": 6300000,
-      "dias": 0,
-      "cierre": "2026-12-11",
-      "keyword": "VUELO",
-      "ofertas_actuales": 1,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 50
-    },
-    {
-      "codigo": "4329-321-COT26",
-      "org": "I MUNICIPALIDAD DE NIQUEN",
-      "titulo": " CONFECCION DE MAPAS DE ACTIVOS COMUNITARIOS DE ALIMENTACIÓN SALUDABLE Y ACTIVIDAD FÍSICA – DESAMU ÑIQUÉN SOL 4155",
-      "monto": 200000,
-      "dias": 0,
-      "cierre": "2026-12-11",
-      "keyword": "MAPAS",
-      "ofertas_actuales": 0,
-      "region": "Región del Ñuble",
-      "momento": "am",
-      "probabilidad": 45
     },
     {
       "codigo": "3884-702-COT26",
