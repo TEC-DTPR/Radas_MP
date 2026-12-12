@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-12T04:57+00:00",
+  "generado": "2026-12-12T13:01+00:00",
   "keywords": [
     "GEÓGRAFO",
     "GIS",
@@ -40,39 +40,26 @@
       "org": "I MUNICIPALIDAD DE LAGO RANCO",
       "titulo": "Elaboración y tramitación del Informe de Mitigación de Impacto Vial (IMIV) Proyecto \"CONSTRUCCIÓN FERIA COSTUMBRISTA, COMUNA DE LAGO RANCO\"",
       "monto": 2500000,
-      "dias": 3,
+      "dias": 2,
       "cierre": "2026-12-15",
       "keyword": "IMIV",
       "ofertas_actuales": 0,
       "region": "Región de Los Ríos",
       "momento": "am",
-      "probabilidad": 61
-    },
-    {
-      "codigo": "3986-475-COT26",
-      "org": "MUNICIPALIDAD DE CORRAL",
-      "titulo": "ADQUISICIÓN DE INSUMOS PARA FOTOGRAFÍA",
-      "monto": 1292679,
-      "dias": 3,
-      "cierre": "2026-12-15",
-      "keyword": "FOTOGRAFÍA",
-      "ofertas_actuales": 0,
-      "region": "Región de Los Ríos",
-      "momento": "am",
-      "probabilidad": 61
+      "probabilidad": 59
     },
     {
       "codigo": "1461054-455-COT26",
       "org": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DEL ELQUI",
       "titulo": " ADQUISICIÓN DE ATLAS, PLANISFERIOS, MAPAS, GLOBOS PARA ESCUELA DAGOBERTO CAMPOS NUÑEZ Y COLEGIO HEROES DE LA CONCEPCION",
       "monto": 1483135,
-      "dias": 2,
+      "dias": 1,
       "cierre": "2026-12-14",
       "keyword": "MAPAS",
       "ofertas_actuales": 0,
       "region": "Región de Coquimbo ",
       "momento": "am",
-      "probabilidad": 59
+      "probabilidad": 57
     },
     {
       "codigo": "2343-723-COT26",
@@ -92,13 +79,13 @@
       "org": "UNIVERSIDAD DE CHILE",
       "titulo": "Adquisición de software para planificación de vuelos y levantamiento LiDAR",
       "monto": 0,
-      "dias": 2,
+      "dias": 1,
       "cierre": "2026-12-14",
       "keyword": "VUELO",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
-      "probabilidad": 49
+      "probabilidad": 47
     },
     {
       "codigo": "1237328-396-COT26",
