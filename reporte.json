@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-15T09:18+00:00",
+  "generado": "2026-12-15T17:42+00:00",
   "keywords": [
     "GEÓGRAFO",
     "GIS",
@@ -36,17 +36,43 @@
   "dias_atras": 7,
   "licitaciones": [
     {
+      "codigo": "4032-38-COT26",
+      "org": "I MUNICIPALIDAD DE CANETE",
+      "titulo": "FOTOGRAMETRÍA AÉREA HUILLINCÓ",
+      "monto": 5000000,
+      "dias": 1,
+      "cierre": "2026-12-17",
+      "keyword": "FOTOGRAMETRÍA",
+      "ofertas_actuales": 0,
+      "region": "Región del Biobío ",
+      "momento": "am",
+      "probabilidad": 57
+    },
+    {
+      "codigo": "950-125-COT26",
+      "org": "SECRETARIA REGIONAL MINISTERIAL DE EDUCACION V REGIÓN",
+      "titulo": "SERVICIO DE REPARACIÓN E INSTALACIÓN DE MANILLAS Y REPARACIÓN DE MARCOS PARA VENTANAS DE EDIFICIO SECREDUC",
+      "monto": 550000,
+      "dias": 1,
+      "cierre": "2026-12-17",
+      "keyword": "MARCOS",
+      "ofertas_actuales": 0,
+      "region": "Región de Valparaíso ",
+      "momento": "am",
+      "probabilidad": 57
+    },
+    {
       "codigo": "2020-263-COT26",
       "org": "Biblioteca del Congreso Nacional",
       "titulo": "ADQUISICIÓN DE EQUIPOS DE VIDEO Y FOTOGRAFIA",
       "monto": 1200000,
-      "dias": 2,
+      "dias": 1,
       "cierre": "2026-12-17",
       "keyword": "FOTOGRAFIA",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
-      "probabilidad": 59
+      "probabilidad": 57
     },
     {
       "codigo": "3378-1735-COT26",
@@ -75,15 +101,28 @@
       "probabilidad": 55
     },
     {
-      "codigo": "5067-3252-COT26",
-      "org": "UNIVERSIDAD DE SANTIAGO DE CHILE",
-      "titulo": "Adquisición de UN pasaje internacional (VUELO DIRECTO): Origen: Paris/Francia - Destino: Santiago/Chile",
-      "monto": 3000000,
+      "codigo": "559322-355-COT26",
+      "org": "UNIVERSIDAD DE CHILE",
+      "titulo": " Horas de Vuelo Helicóptero - TA",
+      "monto": 5000000,
       "dias": 0,
-      "cierre": "2026-12-15",
+      "cierre": "2026-12-16",
       "keyword": "VUELO",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
+      "codigo": "1099402-254-COT26",
+      "org": "CENTRO DE SALUD FAMILIAR CESFAM LLAY LLAY",
+      "titulo": "CESFAM REQUIERE ADQUISICION E INSTALACION MAPAS, PANELES INFORMATIVO, LAMINAS EMPAVONADAS segun eett",
+      "monto": 2500000,
+      "dias": 0,
+      "cierre": "2026-12-16",
+      "keyword": "MAPAS",
+      "ofertas_actuales": 0,
+      "region": "Región de Valparaíso ",
       "momento": "am",
       "probabilidad": 55
     },
@@ -101,6 +140,19 @@
       "probabilidad": 55
     },
     {
+      "codigo": "2863-207-COT26",
+      "org": "I MUNICIPALIDAD PUERTO OCTAY",
+      "titulo": "Adquisición de licencias ArcGIS Online y créditos – DESAM Puerto Octay",
+      "monto": 1360000,
+      "dias": 0,
+      "cierre": "2026-12-16",
+      "keyword": "ARCGIS",
+      "ofertas_actuales": 0,
+      "region": "Región de los Lagos ",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
       "codigo": "1208066-600-COT26",
       "org": "UNIVERSIDAD DE TALCA",
       "titulo": "SERVICIO DE SERVICIO DE INSPECCIÓN AUDIOVISUAL, DIAGNÓSTICO, LIMPIEZA Y CATASTRO DE CÁMARAS DE ALCANTARILLADO Y DUCTOS SANITARIOS, UNIVERSIDAD DE TALCA",
@@ -110,32 +162,6 @@
       "keyword": "CATASTRO",
       "ofertas_actuales": 0,
       "region": "Región del Maule ",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
-      "codigo": "3143-64-COT26",
-      "org": "I MUNICIPALIDAD DE LAGO RANCO",
-      "titulo": "Elaboración y tramitación del Informe de Mitigación de Impacto Vial (IMIV) Proyecto \"CONSTRUCCIÓN FERIA COSTUMBRISTA, COMUNA DE LAGO RANCO\"",
-      "monto": 2500000,
-      "dias": 0,
-      "cierre": "2026-12-15",
-      "keyword": "IMIV",
-      "ofertas_actuales": 0,
-      "region": "Región de Los Ríos",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
-      "codigo": "3986-475-COT26",
-      "org": "MUNICIPALIDAD DE CORRAL",
-      "titulo": "ADQUISICIÓN DE INSUMOS PARA FOTOGRAFÍA",
-      "monto": 1292679,
-      "dias": 0,
-      "cierre": "2026-12-15",
-      "keyword": "FOTOGRAFÍA",
-      "ofertas_actuales": 0,
-      "region": "Región de Los Ríos",
       "momento": "am",
       "probabilidad": 55
     },
@@ -153,19 +179,6 @@
       "probabilidad": 50
     },
     {
-      "codigo": "559322-355-COT26",
-      "org": "UNIVERSIDAD DE CHILE",
-      "titulo": " Horas de Vuelo Helicóptero - TA",
-      "monto": 5000000,
-      "dias": 0,
-      "cierre": "2026-12-15",
-      "keyword": "VUELO",
-      "ofertas_actuales": 1,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 50
-    },
-    {
       "codigo": "2343-723-COT26",
       "org": "I MUNICIPALIDAD DE SANTIAGO",
       "titulo": "Adquisición de licencias de software de ArcGIS",
@@ -177,19 +190,6 @@
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
       "probabilidad": 50
-    },
-    {
-      "codigo": "1060500-32-COT26",
-      "org": "SECRETARIA REGIONAL MINISTERIAL DE BIENES NACIONALES REGION DE NUBLE",
-      "titulo": "COTIZA JALON Y TRIPONE U. CATASTRO",
-      "monto": 299246,
-      "dias": 1,
-      "cierre": "2026-12-16",
-      "keyword": "CATASTRO",
-      "ofertas_actuales": 0,
-      "region": "Región del Ñuble",
-      "momento": "am",
-      "probabilidad": 47
     },
     {
       "codigo": "2292-1217-COT26",
@@ -218,28 +218,15 @@
       "probabilidad": 45
     },
     {
-      "codigo": "2127-143-COT26",
-      "org": "DEPARTAMENTO PROVINCIAL DE CAUQUENES",
-      "titulo": "SE REQUIEREN ADQUIRIR LAMINAS PARA SUBLIMAR, PENDRIVE Y MARCOS PARA FOTOS.",
-      "monto": 206797,
+      "codigo": "1060500-32-COT26",
+      "org": "SECRETARIA REGIONAL MINISTERIAL DE BIENES NACIONALES REGION DE NUBLE",
+      "titulo": "COTIZA JALON Y TRIPONE U. CATASTRO",
+      "monto": 299246,
       "dias": 0,
-      "cierre": "2026-12-15",
-      "keyword": "MARCOS",
+      "cierre": "2026-12-16",
+      "keyword": "CATASTRO",
       "ofertas_actuales": 0,
-      "region": "Región del Maule ",
-      "momento": "am",
-      "probabilidad": 45
-    },
-    {
-      "codigo": "1224953-783-COT26",
-      "org": "CORP MUNICIP ANCUD PARA LA EDUCAC SALUD",
-      "titulo": "ARTÍCULOS DE MENAJE Y MARCOS DE FOTOS - CECOSF CHACAO",
-      "monto": 181280,
-      "dias": 0,
-      "cierre": "2026-12-15",
-      "keyword": "MARCOS",
-      "ofertas_actuales": 0,
-      "region": "Región de los Lagos ",
+      "region": "Región del Ñuble",
       "momento": "am",
       "probabilidad": 45
     },
