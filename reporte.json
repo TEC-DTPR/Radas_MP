@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-16T05:29+00:00",
+  "generado": "2026-12-16T10:38+00:00",
   "keywords": [
     "GEÓGRAFO",
     "GIS",
@@ -209,13 +209,13 @@
       "org": "UNIVERSIDAD DE CHILE",
       "titulo": "Adquisición de software para planificación de vuelos y levantamiento LiDAR",
       "monto": 0,
-      "dias": 1,
+      "dias": 0,
       "cierre": "2026-12-17",
       "keyword": "VUELO",
       "ofertas_actuales": 1,
       "region": "Región Metropolitana de Santiago",
       "momento": "am",
-      "probabilidad": 42
+      "probabilidad": 40
     }
   ]
 }
