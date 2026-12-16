@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-15T17:42+00:00",
+  "generado": "2026-12-16T05:29+00:00",
   "keywords": [
     "GEÓGRAFO",
     "GIS",
@@ -49,19 +49,6 @@
       "probabilidad": 57
     },
     {
-      "codigo": "950-125-COT26",
-      "org": "SECRETARIA REGIONAL MINISTERIAL DE EDUCACION V REGIÓN",
-      "titulo": "SERVICIO DE REPARACIÓN E INSTALACIÓN DE MANILLAS Y REPARACIÓN DE MARCOS PARA VENTANAS DE EDIFICIO SECREDUC",
-      "monto": 550000,
-      "dias": 1,
-      "cierre": "2026-12-17",
-      "keyword": "MARCOS",
-      "ofertas_actuales": 0,
-      "region": "Región de Valparaíso ",
-      "momento": "am",
-      "probabilidad": 57
-    },
-    {
       "codigo": "2020-263-COT26",
       "org": "Biblioteca del Congreso Nacional",
       "titulo": "ADQUISICIÓN DE EQUIPOS DE VIDEO Y FOTOGRAFIA",
@@ -75,28 +62,15 @@
       "probabilidad": 57
     },
     {
-      "codigo": "3378-1735-COT26",
-      "org": "EJERCITO DE CHILE HOSPITAL MILITAR DE SANTIAGO",
-      "titulo": "Adquisición de insumo médico Protector bucal (dentera) tipo mod. gis-11 desechable",
-      "monto": 641410,
+      "codigo": "606-119-COT26",
+      "org": "SUBSECRETARIA DE TELECOMUNICACIONES",
+      "titulo": "Adquisición de 1 pasaje aéreo para vuelo nacional para una funcionaria de la Subsecretaría de Telecomunicaciones",
+      "monto": 750000,
       "dias": 0,
-      "cierre": "2026-12-15",
-      "keyword": "GIS",
-      "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
-      "codigo": "1134432-815-COT26",
-      "org": "I MUNICIPALIDAD DE PUCHUNCAVI",
-      "titulo": "Adquisición de ticket de vuelo parapente de la Oficina de Turismo y Museo",
-      "monto": 300000,
-      "dias": 0,
-      "cierre": "2026-12-15",
+      "cierre": "2026-12-16",
       "keyword": "VUELO",
       "ofertas_actuales": 0,
-      "region": "Región de Valparaíso ",
+      "region": "Región Metropolitana de Santiago",
       "momento": "am",
       "probabilidad": 55
     },
@@ -127,19 +101,6 @@
       "probabilidad": 55
     },
     {
-      "codigo": "1111432-533-COT26",
-      "org": "CONSULTORIO GENERAL URBANO SAN FELIPE",
-      "titulo": "ADQUISICIÓN LETREROS Y MAPAS O.C.I 455",
-      "monto": 2000000,
-      "dias": 0,
-      "cierre": "2026-12-15",
-      "keyword": "MAPAS",
-      "ofertas_actuales": 0,
-      "region": "Región de Valparaíso ",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
       "codigo": "2863-207-COT26",
       "org": "I MUNICIPALIDAD PUERTO OCTAY",
       "titulo": "Adquisición de licencias ArcGIS Online y créditos – DESAM Puerto Octay",
@@ -149,6 +110,19 @@
       "keyword": "ARCGIS",
       "ofertas_actuales": 0,
       "region": "Región de los Lagos ",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
+      "codigo": "4189-406-COT26",
+      "org": "I MUNICIPALIDAD DE LEBU",
+      "titulo": " Adquisición de Dron Profesional para Fotogrametría",
+      "monto": 5000000,
+      "dias": 0,
+      "cierre": "2026-12-16",
+      "keyword": "FOTOGRAMETRÍA",
+      "ofertas_actuales": 0,
+      "region": "Región del Biobío ",
       "momento": "am",
       "probabilidad": 55
     },
@@ -166,6 +140,32 @@
       "probabilidad": 55
     },
     {
+      "codigo": "950-126-COT26",
+      "org": "SECRETARIA REGIONAL MINISTERIAL DE EDUCACION V REGIÓN",
+      "titulo": "SERVICIO DE REPARACIÓN E INSTALACIÓN DE MANILLAS Y REPARACIÓN DE MARCOS PARA VENTANAS DE EDIFICIO SECREDUC",
+      "monto": 550000,
+      "dias": 0,
+      "cierre": "2026-12-16",
+      "keyword": "MARCOS",
+      "ofertas_actuales": 0,
+      "region": "Región de Valparaíso ",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
+      "codigo": "1057379-196-COT26",
+      "org": "SERVICIO DE SALUD ACONCAGUA HOSPITAL DE PUTAENDO",
+      "titulo": "Suministro SIN INSTALACION de dos conjuntos de puertas hospitalarias HPL de doble hoja, con marcos inoxidables y control de acceso, destinados a Medicina y Urgencia, conforme a las EETT adjuntas.CPHS",
+      "monto": 6000000,
+      "dias": 0,
+      "cierre": "2026-12-16",
+      "keyword": "MARCOS",
+      "ofertas_actuales": 0,
+      "region": "Región de Valparaíso ",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
       "codigo": "4738-248-COT26",
       "org": "I MUNICIPALIDAD DE CODEGUA",
       "titulo": " Compra de diseño impresión e instalación del mapa de activos comunitarios de la comuna Programa MAIS FC",
@@ -177,32 +177,6 @@
       "region": "Región del Libertador General Bernardo O´Higgins",
       "momento": "am",
       "probabilidad": 50
-    },
-    {
-      "codigo": "2343-723-COT26",
-      "org": "I MUNICIPALIDAD DE SANTIAGO",
-      "titulo": "Adquisición de licencias de software de ArcGIS",
-      "monto": 7200000,
-      "dias": 0,
-      "cierre": "2026-12-15",
-      "keyword": "ARCGIS",
-      "ofertas_actuales": 1,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 50
-    },
-    {
-      "codigo": "2292-1217-COT26",
-      "org": "I MUNICIPALIDAD DE TALCA",
-      "titulo": " MAPA ACRILICO - OP 12403 (NMC) - CONV. CECOSF C. TRUPP",
-      "monto": 135000,
-      "dias": 0,
-      "cierre": "2026-12-15",
-      "keyword": "MAPA",
-      "ofertas_actuales": 0,
-      "region": "Región del Maule ",
-      "momento": "am",
-      "probabilidad": 45
     },
     {
       "codigo": "48-157-COT26",
