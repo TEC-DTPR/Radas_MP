@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-16T20:42+00:00",
+  "generado": "2026-12-17T01:41+00:00",
   "keywords": [
     "GEÓGRAFO",
     "GIS",
@@ -49,17 +49,17 @@
       "probabilidad": 62
     },
     {
-      "codigo": "2863-207-COT26",
-      "org": "I MUNICIPALIDAD PUERTO OCTAY",
-      "titulo": "Adquisición de licencias ArcGIS Online y créditos – DESAM Puerto Octay",
-      "monto": 1360000,
-      "dias": 1,
+      "codigo": "3517-318-COT26",
+      "org": "I MUNICIPALIDAD DE TRAIGUEN",
+      "titulo": "Mapas territoriales de Activos según Programa MAIS",
+      "monto": 500000,
+      "dias": 0,
       "cierre": "2026-12-17",
-      "keyword": "ARCGIS",
+      "keyword": "MAPA",
       "ofertas_actuales": 0,
-      "region": "Región de los Lagos ",
+      "region": "Región de la Araucanía ",
       "momento": "am",
-      "probabilidad": 57
+      "probabilidad": 55
     },
     {
       "codigo": "5517-636-COT26",
@@ -140,15 +140,15 @@
       "probabilidad": 55
     },
     {
-      "codigo": "4189-406-COT26",
-      "org": "I MUNICIPALIDAD DE LEBU",
-      "titulo": " Adquisición de Dron Profesional para Fotogrametría",
-      "monto": 5000000,
+      "codigo": "2863-207-COT26",
+      "org": "I MUNICIPALIDAD PUERTO OCTAY",
+      "titulo": "Adquisición de licencias ArcGIS Online y créditos – DESAM Puerto Octay",
+      "monto": 1360000,
       "dias": 0,
-      "cierre": "2026-12-16",
-      "keyword": "FOTOGRAMETRÍA",
+      "cierre": "2026-12-17",
+      "keyword": "ARCGIS",
       "ofertas_actuales": 0,
-      "region": "Región del Biobío ",
+      "region": "Región de los Lagos ",
       "momento": "am",
       "probabilidad": 55
     },
