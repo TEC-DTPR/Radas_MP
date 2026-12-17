@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-17T17:32+00:00",
+  "generado": "2026-12-17T21:43+00:00",
   "keywords": [
     "GEÓGRAFO",
     "GIS",
@@ -62,6 +62,19 @@
       "probabilidad": 60
     },
     {
+      "codigo": "3517-323-COT26",
+      "org": "I MUNICIPALIDAD DE TRAIGUEN",
+      "titulo": "Mapas territoriales de Activos según Programa MAIS",
+      "monto": 500000,
+      "dias": 0,
+      "cierre": "2026-12-18",
+      "keyword": "MAPA",
+      "ofertas_actuales": 0,
+      "region": "Región de la Araucanía ",
+      "momento": "am",
+      "probabilidad": 55
+    },
+    {
       "codigo": "3517-318-COT26",
       "org": "I MUNICIPALIDAD DE TRAIGUEN",
       "titulo": "Mapas territoriales de Activos según Programa MAIS",
@@ -80,7 +93,7 @@
       "titulo": "Compra 1021 - Impresiones de gráficas, cédulas, textos de sala y otros para exposición \"Illarini\" de aruma en MAPA GAM",
       "monto": 800000,
       "dias": 0,
-      "cierre": "2026-12-17",
+      "cierre": "2026-12-18",
       "keyword": "MAPA",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
@@ -114,19 +127,6 @@
       "probabilidad": 55
     },
     {
-      "codigo": "1099402-254-COT26",
-      "org": "CENTRO DE SALUD FAMILIAR CESFAM LLAY LLAY",
-      "titulo": "CESFAM REQUIERE ADQUISICION E INSTALACION MAPAS, PANELES INFORMATIVO, LAMINAS EMPAVONADAS segun eett",
-      "monto": 2500000,
-      "dias": 0,
-      "cierre": "2026-12-17",
-      "keyword": "MAPAS",
-      "ofertas_actuales": 0,
-      "region": "Región de Valparaíso ",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
       "codigo": "2863-207-COT26",
       "org": "I MUNICIPALIDAD PUERTO OCTAY",
       "titulo": "Adquisición de licencias ArcGIS Online y créditos – DESAM Puerto Octay",
@@ -140,64 +140,12 @@
       "probabilidad": 55
     },
     {
-      "codigo": "3705-564-COT26",
-      "org": "I MUNICIPALIDAD DE LOS SAUCES",
-      "titulo": "ADQUISICIÓN DE ALZAS PARA ABEJAS COMPLETAS  CON MARCOS ALAMBRADOS Y CERA ESTAMPADA, SECPLA SP 22692",
-      "monto": 1620010,
-      "dias": 0,
-      "cierre": "2026-12-17",
-      "keyword": "MARCOS",
-      "ofertas_actuales": 0,
-      "region": "Región de la Araucanía ",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
-      "codigo": "1057379-196-COT26",
-      "org": "SERVICIO DE SALUD ACONCAGUA HOSPITAL DE PUTAENDO",
-      "titulo": "Suministro SIN INSTALACION de dos conjuntos de puertas hospitalarias HPL de doble hoja, con marcos inoxidables y control de acceso, destinados a Medicina y Urgencia, conforme a las EETT adjuntas.CPHS",
-      "monto": 6000000,
-      "dias": 0,
-      "cierre": "2026-12-17",
-      "keyword": "MARCOS",
-      "ofertas_actuales": 0,
-      "region": "Región de Valparaíso ",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
-      "codigo": "5740-268-COT26",
-      "org": "DIRECCION REGIONAL DE GENDARMERIA DE CHILE, REGION",
-      "titulo": "IMPLEMENTOS DE FOTOGRAFIA Y GRABACIÓN PARA C.P. VALDIVIA",
-      "monto": 5355000,
-      "dias": 0,
-      "cierre": "2026-12-17",
-      "keyword": "FOTOGRAFIA",
-      "ofertas_actuales": 0,
-      "region": "Región de Los Ríos",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
       "codigo": "5178-6106-COT26",
       "org": "UNIVERSIDAD DE CHILE",
       "titulo": "Adquisición de equipamiento audiovisual, fotografía y accesorios tecnológicos PROYECTO FIDA25 FAMED/SP 1083709/JL",
       "monto": 4405000,
       "dias": 0,
       "cierre": "2026-12-18",
-      "keyword": "FOTOGRAFÍA",
-      "ofertas_actuales": 0,
-      "region": "Región Metropolitana de Santiago",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
-      "codigo": "1643-1095-COT26",
-      "org": "SERVICIO NACIONAL DE SALUD HOSPITAL DE T",
-      "titulo": " Adquisición de Mascarillas Laríngeas con mango tipo Fastrach Medidas Fotografía Referencia Adjunta con Despacho Incluido",
-      "monto": 965000,
-      "dias": 0,
-      "cierre": "2026-12-17",
       "keyword": "FOTOGRAFÍA",
       "ofertas_actuales": 0,
       "region": "Región Metropolitana de Santiago",
