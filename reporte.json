@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-23T04:03+00:00",
+  "generado": "2026-12-23T18:34+00:00",
   "keywords": [
     "GEÓGRAFO",
     "GIS",
@@ -36,15 +36,15 @@
   "dias_atras": 7,
   "licitaciones": [
     {
-      "codigo": "3921-566-COT26",
-      "org": "I MUNICIPALIDAD DE VILLARRICA",
-      "titulo": "MAPA CECOSF TODOS LOS SANTOS",
-      "monto": 321911,
+      "codigo": "1070329-278-COT26",
+      "org": "CESFAM LIRQUEN",
+      "titulo": "JSR/MONITOR AMBULATORIO DE PRESIÓN ARTERIAL (MAPA)",
+      "monto": 2000000,
       "dias": 0,
-      "cierre": "2026-12-23",
+      "cierre": "2026-12-24",
       "keyword": "MAPA",
       "ofertas_actuales": 0,
-      "region": "Región de la Araucanía ",
+      "region": "Región del Biobío ",
       "momento": "am",
       "probabilidad": 55
     },
@@ -75,32 +75,6 @@
       "probabilidad": 55
     },
     {
-      "codigo": "2430-319-COT26",
-      "org": "I MUNICIPALIDAD DE ANTOFAGASTA",
-      "titulo": "ADQUISICIÓN DE MATERIAL GRÁFICO (MAPAS, CUADERNILLOS, GUÍAS Y POSTALES), PARA TURISMO Y CULTURA",
-      "monto": 6999104,
-      "dias": 0,
-      "cierre": "2026-12-23",
-      "keyword": "MAPAS",
-      "ofertas_actuales": 0,
-      "region": "Región de Antofagasta ",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
-      "codigo": "3614-241-COT26",
-      "org": "I MUNICIPALIDAD DE VICUNA",
-      "titulo": "MAPAS ORIENTADORES PARA CESFAM Y POSTAS DE SALUD DESAM VICUÑA",
-      "monto": 1500000,
-      "dias": 0,
-      "cierre": "2026-12-23",
-      "keyword": "MAPAS",
-      "ofertas_actuales": 0,
-      "region": "Región de Coquimbo ",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
       "codigo": "4280-588-COT26",
       "org": "I MUNICIPALIDAD DE CATEMU",
       "titulo": " SE SOLICITA COTIZAR SERVICIO DE MANTENCIÓN PREVENTIVA POR UN AÑO A SEMAFORIZACIÓN.",
@@ -114,30 +88,43 @@
       "probabilidad": 55
     },
     {
-      "codigo": "387-532-COT26",
-      "org": "I MUNICIPALIDAD DE LOS MUERMOS",
-      "titulo": "Adquisición de diplomas y marcos – Programa Movimiento para Todos",
-      "monto": 132313,
-      "dias": 0,
-      "cierre": "2026-12-23",
+      "codigo": "3615-254-COT26",
+      "org": "ILUSTRE MINICIPALIDAD DE COMBARBALA",
+      "titulo": "MATERIAL ESCOLAR PARA JARDÍN INFANTIL VTF JUNJI DE SAN MARCOS",
+      "monto": 170000,
+      "dias": 1,
+      "cierre": "2026-12-25",
       "keyword": "MARCOS",
       "ofertas_actuales": 0,
-      "region": "Región de los Lagos ",
+      "region": "Región de Coquimbo ",
+      "momento": "am",
+      "probabilidad": 47
+    },
+    {
+      "codigo": "2211-1420-COT26",
+      "org": "I MUNICIPALIDAD DE LIMACHE",
+      "titulo": "GALVANOS Y MARCOS DE MADERA SOL 71 DEPORTES, CULTURA Y EVENTOS ",
+      "monto": 280000,
+      "dias": 0,
+      "cierre": "2026-12-24",
+      "keyword": "MARCOS",
+      "ofertas_actuales": 0,
+      "region": "Región de Valparaíso ",
       "momento": "am",
       "probabilidad": 45
     },
     {
-      "codigo": "5178-6106-COT26",
-      "org": "UNIVERSIDAD DE CHILE",
-      "titulo": "Adquisición de equipamiento audiovisual, fotografía y accesorios tecnológicos PROYECTO FIDA25 FAMED/SP 1083709/JL",
-      "monto": 4405000,
-      "dias": 0,
-      "cierre": "2026-12-23",
-      "keyword": "FOTOGRAFÍA",
-      "ofertas_actuales": 8,
-      "region": "Región Metropolitana de Santiago",
+      "codigo": "387-532-COT26",
+      "org": "I MUNICIPALIDAD DE LOS MUERMOS",
+      "titulo": "Adquisición de diplomas y marcos – Programa Movimiento para Todos",
+      "monto": 132313,
+      "dias": 4,
+      "cierre": "2026-12-28",
+      "keyword": "MARCOS",
+      "ofertas_actuales": 5,
+      "region": "Región de los Lagos ",
       "momento": "am",
-      "probabilidad": 15
+      "probabilidad": 28
     }
   ]
 }
