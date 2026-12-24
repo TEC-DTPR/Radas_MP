@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-24T04:10+00:00",
+  "generado": "2026-12-24T18:11+00:00",
   "keywords": [
     "GEÓGRAFO",
     "GIS",
@@ -36,17 +36,43 @@
   "dias_atras": 7,
   "licitaciones": [
     {
-      "codigo": "1070329-278-COT26",
-      "org": "CESFAM LIRQUEN",
-      "titulo": "JSR/MONITOR AMBULATORIO DE PRESIÓN ARTERIAL (MAPA)",
-      "monto": 2000000,
-      "dias": 0,
-      "cierre": "2026-12-24",
-      "keyword": "MAPA",
+      "codigo": "1596-122-COT26",
+      "org": "GOBIERNO REGIONAL VII REGION",
+      "titulo": "ADQUISICIÓN DE MARCOS PARA DIPLOMAS – GOBIERNO REGIONAL DEL MAULE",
+      "monto": 1100000,
+      "dias": 3,
+      "cierre": "2026-12-28",
+      "keyword": "MARCOS",
       "ofertas_actuales": 0,
-      "region": "Región del Biobío ",
+      "region": "Región del Maule ",
       "momento": "am",
-      "probabilidad": 55
+      "probabilidad": 61
+    },
+    {
+      "codigo": "4117-355-COT26",
+      "org": "I MUNICIPALIDAD DE CURACAUTIN",
+      "titulo": "Adquisición de galvanos, marcos para diplomas y otros para el Programa Mujeres Jefas de Hogar",
+      "monto": 1083065,
+      "dias": 3,
+      "cierre": "2026-12-28",
+      "keyword": "MARCOS",
+      "ofertas_actuales": 0,
+      "region": "Región de la Araucanía ",
+      "momento": "am",
+      "probabilidad": 61
+    },
+    {
+      "codigo": "377-499-COT26",
+      "org": "I MUNICIPALIDAD DE ALGARROBO",
+      "titulo": " EQUIPAMIENTO FOTOGRAFIA",
+      "monto": 500000,
+      "dias": 2,
+      "cierre": "2026-12-27",
+      "keyword": "FOTOGRAFIA",
+      "ofertas_actuales": 0,
+      "region": "Región de Valparaíso ",
+      "momento": "am",
+      "probabilidad": 59
     },
     {
       "codigo": "4280-588-COT26",
@@ -66,24 +92,11 @@
       "org": "ILUSTRE MINICIPALIDAD DE COMBARBALA",
       "titulo": "MATERIAL ESCOLAR PARA JARDÍN INFANTIL VTF JUNJI DE SAN MARCOS",
       "monto": 170000,
-      "dias": 1,
+      "dias": 0,
       "cierre": "2026-12-25",
       "keyword": "MARCOS",
       "ofertas_actuales": 0,
       "region": "Región de Coquimbo ",
-      "momento": "am",
-      "probabilidad": 47
-    },
-    {
-      "codigo": "2211-1420-COT26",
-      "org": "I MUNICIPALIDAD DE LIMACHE",
-      "titulo": "GALVANOS Y MARCOS DE MADERA SOL 71 DEPORTES, CULTURA Y EVENTOS ",
-      "monto": 280000,
-      "dias": 0,
-      "cierre": "2026-12-24",
-      "keyword": "MARCOS",
-      "ofertas_actuales": 0,
-      "region": "Región de Valparaíso ",
       "momento": "am",
       "probabilidad": 45
     },
@@ -92,13 +105,26 @@
       "org": "I MUNICIPALIDAD DE LOS MUERMOS",
       "titulo": "Adquisición de diplomas y marcos – Programa Movimiento para Todos",
       "monto": 132313,
-      "dias": 4,
+      "dias": 3,
       "cierre": "2026-12-28",
       "keyword": "MARCOS",
       "ofertas_actuales": 5,
       "region": "Región de los Lagos ",
       "momento": "am",
-      "probabilidad": 28
+      "probabilidad": 26
+    },
+    {
+      "codigo": "2211-1420-COT26",
+      "org": "I MUNICIPALIDAD DE LIMACHE",
+      "titulo": "GALVANOS Y MARCOS DE MADERA SOL 71 DEPORTES, CULTURA Y EVENTOS ",
+      "monto": 280000,
+      "dias": 0,
+      "cierre": "2026-12-25",
+      "keyword": "MARCOS",
+      "ofertas_actuales": 5,
+      "region": "Región de Valparaíso ",
+      "momento": "am",
+      "probabilidad": 20
     }
   ]
 }
