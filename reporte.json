@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-24T18:11+00:00",
+  "generado": "2026-12-24T23:20+00:00",
   "keywords": [
     "GEÓGRAFO",
     "GIS",
@@ -73,19 +73,6 @@
       "region": "Región de Valparaíso ",
       "momento": "am",
       "probabilidad": 59
-    },
-    {
-      "codigo": "4280-588-COT26",
-      "org": "I MUNICIPALIDAD DE CATEMU",
-      "titulo": " SE SOLICITA COTIZAR SERVICIO DE MANTENCIÓN PREVENTIVA POR UN AÑO A SEMAFORIZACIÓN.",
-      "monto": 5700976,
-      "dias": 0,
-      "cierre": "2026-12-24",
-      "keyword": "SEMAFORIZACIÓN",
-      "ofertas_actuales": 1,
-      "region": "Región de Valparaíso ",
-      "momento": "am",
-      "probabilidad": 50
     },
     {
       "codigo": "3615-254-COT26",
