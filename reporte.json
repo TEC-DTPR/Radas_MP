@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-28T03:56+00:00",
+  "generado": "2026-12-28T21:55+00:00",
   "keywords": [
     "GEÓGRAFO",
     "GIS",
@@ -34,45 +34,5 @@
     "FOTOGRAFÍA"
   ],
   "dias_atras": 7,
-  "licitaciones": [
-    {
-      "codigo": "1596-122-COT26",
-      "org": "GOBIERNO REGIONAL VII REGION",
-      "titulo": "ADQUISICIÓN DE MARCOS PARA DIPLOMAS – GOBIERNO REGIONAL DEL MAULE",
-      "monto": 1100000,
-      "dias": 0,
-      "cierre": "2026-12-28",
-      "keyword": "MARCOS",
-      "ofertas_actuales": 0,
-      "region": "Región del Maule ",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
-      "codigo": "4117-355-COT26",
-      "org": "I MUNICIPALIDAD DE CURACAUTIN",
-      "titulo": "Adquisición de galvanos, marcos para diplomas y otros para el Programa Mujeres Jefas de Hogar",
-      "monto": 1083065,
-      "dias": 0,
-      "cierre": "2026-12-28",
-      "keyword": "MARCOS",
-      "ofertas_actuales": 0,
-      "region": "Región de la Araucanía ",
-      "momento": "am",
-      "probabilidad": 55
-    },
-    {
-      "codigo": "387-532-COT26",
-      "org": "I MUNICIPALIDAD DE LOS MUERMOS",
-      "titulo": "Adquisición de diplomas y marcos – Programa Movimiento para Todos",
-      "monto": 132313,
-      "dias": 0,
-      "cierre": "2026-12-28",
-      "keyword": "MARCOS",
-      "ofertas_actuales": 5,
-      "region": "Región de los Lagos ",
-      "momento": "am",
-      "probabilidad": 20
-    }
-  ]
+  "licitaciones": []
 }
