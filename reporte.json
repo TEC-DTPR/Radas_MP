@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2026-12-31T04:23+00:00",
+  "generado": "2026-12-31T19:23+00:00",
   "keywords": [
     "GEÓGRAFO",
     "GIS",
@@ -36,6 +36,19 @@
   "dias_atras": 7,
   "licitaciones": [
     {
+      "codigo": "685103-222-COT26",
+      "org": "LSDH 91 SARGENTO ALDEA",
+      "titulo": "ADQUISICION DE PINTURA Y DILUYENTE PARA CUEBIERTA DE VUELO",
+      "monto": 650000,
+      "dias": 3,
+      "cierre": "2027-01-04",
+      "keyword": "VUELO",
+      "ofertas_actuales": 0,
+      "region": "Región de Valparaíso ",
+      "momento": "am",
+      "probabilidad": 61
+    },
+    {
       "codigo": "1422039-411-COT26",
       "org": "CORPORACION DE DESARROLLO TERRITORIAL Y TURISMO DE LA REGION METROPOLITANA",
       "titulo": "SC155 SERVICIO DE DESARROLLO E INTEGRACIÓN DE UNA PLATAFORMA DIGITAL GEORREFERENCIA DE ACCESO PUBLICO PARA LA RED DE REFUGIOS CLIMÁTICOS",
@@ -53,26 +66,13 @@
       "org": "HOSPITAL DE LA FAMILIA Y LA COMUNIDAD SANTO TOMAS DE LIMACHE",
       "titulo": "CEPILLO DE CERDAS METÁLICAS PARA LIMPIEZA DE INSTRUMENTAL ***Favor enviar cotización y fotografía de producto a enviar para participar del proceso***",
       "monto": 260000,
-      "dias": 5,
+      "dias": 4,
       "cierre": "2027-01-05",
       "keyword": "FOTOGRAFÍA",
       "ofertas_actuales": 0,
       "region": "Región de Valparaíso ",
       "momento": "am",
-      "probabilidad": 55
-    },
-    {
-      "codigo": "3449-116-COT26",
-      "org": "I MUNICIPALIDAD DE COBQUECURA",
-      "titulo": "ADQUISICION DE MARCOS PORTA CERTIFICADO PARA JARDIN INFANTIL LA RANITA DE LA COMUNA DE COBQUECURA",
-      "monto": 60000,
-      "dias": 0,
-      "cierre": "2026-12-31",
-      "keyword": "MARCOS",
-      "ofertas_actuales": 0,
-      "region": "Región del Ñuble",
-      "momento": "am",
-      "probabilidad": 45
+      "probabilidad": 53
     }
   ]
 }
