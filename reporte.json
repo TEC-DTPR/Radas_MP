@@ -1,6 +1,6 @@
 {
   "momento": "am",
-  "generado": "2027-01-01T04:41+00:00",
+  "generado": "2027-01-01T19:19+00:00",
   "keywords": [
     "GEÓGRAFO",
     "GIS",
@@ -40,26 +40,26 @@
       "org": "LSDH 91 SARGENTO ALDEA",
       "titulo": "ADQUISICION DE PINTURA Y DILUYENTE PARA CUEBIERTA DE VUELO",
       "monto": 650000,
-      "dias": 3,
+      "dias": 2,
       "cierre": "2027-01-04",
       "keyword": "VUELO",
       "ofertas_actuales": 0,
       "region": "Región de Valparaíso ",
       "momento": "am",
-      "probabilidad": 61
+      "probabilidad": 59
     },
     {
       "codigo": "2170-672-COT26",
       "org": "HOSPITAL DE LA FAMILIA Y LA COMUNIDAD SANTO TOMAS DE LIMACHE",
       "titulo": "CEPILLO DE CERDAS METÁLICAS PARA LIMPIEZA DE INSTRUMENTAL ***Favor enviar cotización y fotografía de producto a enviar para participar del proceso***",
       "monto": 260000,
-      "dias": 4,
+      "dias": 3,
       "cierre": "2027-01-05",
       "keyword": "FOTOGRAFÍA",
       "ofertas_actuales": 0,
       "region": "Región de Valparaíso ",
       "momento": "am",
-      "probabilidad": 53
+      "probabilidad": 51
     }
   ]
 }
